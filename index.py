@@ -15,13 +15,13 @@ if num2 != 0:
     quotient_result = num1 / num2
 else:
     quotient_result = "Cannot divide by zero"
-
-quotient_result = num1 / num2
+ 
 
 print(f"Results of your two numbers:")
 print(f"Sum: {sum_result}")  
 print(f"Difference: {difference_result}")  
 print(f"Product: {product_result}")  
 print(f"Quotient: {quotient_result}")
+
 
 
